@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI System Design Interview Agent</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <aside id="sidebar">
+            <h2>Saved Designs</h2>
+            <ul id="saved-list"></ul>
+        </aside>
+        <main id="main">
+            <header>
+                <h1>AI System Design Interview Agent</h1>
+                <button id="theme-toggle">Light/Dark</button>
+            </header>
+            <section id="controls">
+                <select id="mode">
+                    <option value="generate">Generate Design</option>
+                    <option value="critique">Critique Design</option>
+                    <option value="diagram">Diagram Only</option>
+                    <option value="compare">Compare Two Systems</option>
+                    <option value="followup">Follow-up Question</option>
+                    <option value="scoring">Scoring</option>
+                    <option value="interview">Interview Mode</option>
+                    <option value="lld">Low-Level Design</option>
+                    <option value="resume">Resume Bullet</option>
+                </select>
+                <textarea id="prompt" placeholder="Enter your prompt or question..."></textarea>
+                <input id="fileA" type="file" style="display:none" />
+                <input id="fileB" type="file" style="display:none" />
+                <button id="run-btn">Run</button>
+            </section>
+            <section id="output-controls">
+                <button id="copy-btn">Copy</button>
+                <button id="export-pdf-btn">Export PDF</button>
+            </section>
+            <section id="output">
+                <article id="markdown-output"></article>
+                <div id="diagram-output"></div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
